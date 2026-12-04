@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6fb; padding: 20px; max-width: 700px; margin: auto; }
+    h1 { color: #1b2a49; }
+ 
+    /* ---------- Pseudo-classes ---------- */
+    a:link    { color: #0b5ed7; }
+    a:visited { color: purple; }
+    a:hover   { color: #e31e24; text-decoration: underline; }
+    a:active  { color: orange; }
+ 
+    button { padding: 10px 20px; border: none; background: #1b2a49; color: white; border-radius: 5px; }
+    button:hover { background: #e31e24; }
+    input:focus { outline: none; border: 2px solid #e31e24; background: #fff8f8; }
+ 
+    li:first-child { font-weight: bold; }
+    li:last-child  { color: green; }
+    tr:nth-child(odd) { background: #e8ecf5; }
+    li:not(.done)::before { content: "\2610  "; }   /* empty checkbox */
+ 
+    /* ---------- Pseudo-elements ---------- */
+    p.intro::first-letter { font-size: 40px; color: #e31e24; font-weight: bold; float: left; margin-right: 6px; }
+    p.intro::first-line   { font-variant: small-caps; }
+    ::selection     { background: #ffd400; color: black; }
+    input::placeholder { color: #999; font-style: italic; }
+ 
+    /* Decorative content with ::before and ::after */
+    .title::before { content: "\2605  "; color: gold; }
+    .title::after  { content: "  \2605"; color: gold; }
+ 
+    .new::after { content: "NEW"; background: #e31e24; color: white; font-size: 11px;
+                  padding: 2px 6px; border-radius: 10px; margin-left: 8px; }
+ 
+    a.external::after { content: " \2197"; }   /* arrow after external links */
+ 
+    .quote::before { content: "\201C"; font-size: 40px; color: #aaa; vertical-align: -12px; }
+    .quote::after  { content: "\201D"; font-size: 40px; color: #aaa; vertical-align: -12px; }
+  </style>
+</head>
+<body>
+  <h1 class="title">Pseudo Demo</h1>
+ 
+  <p class="intro">Pseudo-elements let us style a part of an element, such as its first letter or first line, without changing the HTML structure at all.</p>
+ 
+  <h3 class="new">Technova 2026</h3>
+  <p class="quote" style="font-style:italic">Learning never exhausts the mind</p>
+ 
+  <h3>Links</h3>
+  <p><a href="#">Normal link</a> | <a class="external" href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+ 
+  <h3>To-do List</h3>
+  <ul style="list-style:none">
+    <li>Finish IWT practical file</li>
+    <li>Revise CSS selectors</li>
+    <li class="done">Submit assignment</li>
+  </ul>
+ 
+  <h3>Table</h3>
+  <table width="100%" cellpadding="6">
+    <tr><td>Row 1 (odd)</td><td>HTML</td></tr>
+    <tr><td>Row 2 (even)</td><td>CSS</td></tr>
+    <tr><td>Row 3 (odd)</td><td>Bootstrap</td></tr>
+  </table>
+ 
+  <h3>Form</h3>
+  <input type="text" placeholder="Click here to see :focus">
+  <button>Hover me</button>
+</body>
+</html>
