@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card Layout</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eef1f6; margin: 0; padding: 20px; }
+    h1 { text-align: center; color: #1b2a49; }
+ 
+    .container { display: flex; justify-content: center; }
+ 
+    .card {
+      width: 220px;                  /* width */
+      height: 300px;                 /* height */
+      margin: 15px;                  /* space outside */
+      padding: 15px;                 /* space inside */
+      border: 3px solid #e31e24;     /* border */
+      border-radius: 10px;
+      background-color: white;       /* background */
+      box-sizing: border-box;        /* border and padding included in width/height */
+      text-align: center;
+    }
+    .card h3 { margin-top: 0; color: #1b2a49; }
+    .price { font-size: 22px; color: #e31e24; font-weight: bold; }
+    .btn { background: #1b2a49; color: white; padding: 8px 16px; display: inline-block; border-radius: 4px; }
+ 
+    /* Box-sizing demo */
+    .content-box { box-sizing: content-box; width: 200px; padding: 20px; border: 5px solid green; background: #d4f5d4; }
+    .border-box  { box-sizing: border-box;  width: 200px; padding: 20px; border: 5px solid blue;  background: #d4e4f5; }
+  </style>
+</head>
+<body>
+  <h1>Student Store</h1>
+  <div class="container">
+    <div class="card" style="background-color:#fff7e6;">
+      <h3>Notebook Pack</h3>
+      <p>Set of 5 ruled notebooks for all subjects.</p>
+      <p class="price">Rs. 250</p>
+      <span class="btn">Buy Now</span>
+    </div>
+    <div class="card" style="background-color:#e8f7ff;">
+      <h3>Scientific Calculator</h3>
+      <p>Useful for mathematics and physics classes.</p>
+      <p class="price">Rs. 650</p>
+      <span class="btn">Buy Now</span>
+    </div>
+    <div class="card" style="background-color:#eaffea;">
+      <h3>Backpack</h3>
+      <p>Strong and spacious bag with laptop sleeve.</p>
+      <p class="price">Rs. 1200</p>
+      <span class="btn">Buy Now</span>
+    </div>
+  </div>
+ 
+  <h2 style="text-align:center">box-sizing Comparison</h2>
+  <div style="display:flex; justify-content:center; gap:30px;">
+    <div class="content-box">content-box<br>width 200px (total 250px)</div>
+    <div class="border-box">border-box<br>width 200px (total 200px)</div>
+  </div>
+</body>
+</html>
