@@ -1,0 +1,29 @@
+/* Element selectors */
+body { font-family: Arial, sans-serif; color: #333; background: #f4f4f4; }
+h1, h2 { color: #1b2a49; }              /* group selector */
+ 
+/* Class selector */
+.profile { background: white; width: 420px; padding: 15px; margin: 20px; border-radius: 8px; }
+.highlight { background: yellow; }
+ 
+/* ID selector */
+#student-name { color: crimson; font-size: 28px; }
+ 
+/* Attribute selectors */
+a[target="_blank"] { color: green; }
+input[type="text"] { border: 2px solid #1b2a49; padding: 5px; }
+ 
+/* Combined selectors */
+.profile p { line-height: 1.6; }               /* descendant */
+.profile > h2 { border-bottom: 2px solid red; } /* child */
+h2 + p { font-weight: bold; }                   /* adjacent sibling */
+ul li.skill:first-child { color: blue; }
+ 
+/* Specificity demo: ID (100) > class (10) > element (1) */
+p { color: gray; }
+p.note { color: orange; }
+#special { color: purple; }
+ 
+/* Inheritance demo: children inherit font-size and color from parent */
+.parent { font-size: 20px; color: darkred; border: 1px dashed black; padding: 8px; }
+.parent .child { border: 1px solid blue; }   /* border is NOT inherited */
