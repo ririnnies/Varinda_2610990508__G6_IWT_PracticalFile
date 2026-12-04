@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technova 2026</title>
+  <!-- Minified CSS -->
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <!-- Banner: WebP with JPEG fallback, width/height stop layout shift -->
+  <picture>
+    <source srcset="images/banner.webp" type="image/webp">
+    <img class="banner" src="images/banner.jpg" width="1200" height="600" alt="Technova 2026 banner">
+  </picture>
+ 
+  <h1>Technova 2026 Gallery</h1>
+  <div class="gallery">
+    <figure>
+      <picture>
+        <source srcset="images/gallery1.webp" type="image/webp">
+        <img src="images/gallery1.jpg" width="600" height="375" loading="lazy" alt="Hackathon">
+      </picture>
+      <figcaption>Hackathon</figcaption>
+    </figure>
+    <figure>
+      <picture>
+        <source srcset="images/gallery2.webp" type="image/webp">
+        <img src="images/gallery2.jpg" width="600" height="375" loading="lazy" alt="Robotics workshop">
+      </picture>
+      <figcaption>Robotics Workshop</figcaption>
+    </figure>
+    <figure>
+      <picture>
+        <source srcset="images/gallery3.webp" type="image/webp">
+        <img src="images/gallery3.jpg" width="600" height="375" loading="lazy" alt="Cultural night">
+      </picture>
+      <figcaption>Cultural Night</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
