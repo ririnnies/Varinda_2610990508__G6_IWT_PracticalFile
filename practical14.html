@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Canteen Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #fff8f0; }
+    header { background: #e31e24; color: white; text-align: center; padding: 15px; }
+ 
+    /* Flex container */
+    .menu {
+      display: flex;
+      flex-direction: row;           /* direction */
+      flex-wrap: wrap;               /* wrapping */
+      justify-content: center;       /* alignment on main axis */
+      align-items: stretch;          /* alignment on cross axis */
+      gap: 20px;                     /* spacing */
+      padding: 25px;
+    }
+ 
+    /* Flex items */
+    .item {
+      flex: 1 1 220px;               /* grow, shrink, basis (sizing) */
+      max-width: 280px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.2);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .pic { height: 110px; display: flex; align-items: center; justify-content: center;
+           color: white; font-size: 40px; font-weight: bold; }
+    .info { padding: 12px; flex: 1; }
+    .info h3 { margin: 0 0 6px; }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; padding: 12px; border-top: 1px solid #eee; }
+    .price { color: #e31e24; font-weight: bold; }
+    button { background: #1b2a49; color: white; border: none; padding: 6px 12px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Canteen Menu</h1></header>
+ 
+  <div class="menu">
+    <div class="item">
+      <div class="pic" style="background:#d9822b">CB</div>
+      <div class="info"><h3>Chole Bhature</h3><p>Spicy chickpea curry with fluffy bhature.</p></div>
+      <div class="footer-row"><span class="price">Rs. 80</span><button>Add</button></div>
+    </div>
+    <div class="item">
+      <div class="pic" style="background:#2e8b57">PT</div>
+      <div class="info"><h3>Paneer Tikka</h3><p>Grilled paneer cubes with mint chutney.</p></div>
+      <div class="footer-row"><span class="price">Rs. 120</span><button>Add</button></div>
+    </div>
+    <div class="item">
+      <div class="pic" style="background:#8e44ad">VB</div>
+      <div class="info"><h3>Veg Burger</h3><p>Crispy patty with fresh veggies and sauce.</p></div>
+      <div class="footer-row"><span class="price">Rs. 60</span><button>Add</button></div>
+    </div>
+    <div class="item">
+      <div class="pic" style="background:#2980b9">CF</div>
+      <div class="info"><h3>Cold Coffee</h3><p>Chilled coffee with ice cream topping.</p></div>
+      <div class="footer-row"><span class="price">Rs. 50</span><button>Add</button></div>
+    </div>
+    <div class="item">
+      <div class="pic" style="background:#c0392b">MM</div>
+      <div class="info"><h3>Momos</h3><p>Steamed veg momos with spicy red chutney.</p></div>
+      <div class="footer-row"><span class="price">Rs. 70</span><button>Add</button></div>
+    </div>
+  </div>
+</body>
+</html>
