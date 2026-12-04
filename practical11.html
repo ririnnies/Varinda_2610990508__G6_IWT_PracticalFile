@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Demo - Inline, Internal and External</title>
+ 
+  <!-- 1. External CSS -->
+  <link rel="stylesheet" href="style11.css">
+ 
+  <!-- 2. Internal CSS -->
+  <style>
+    p.internal {
+      color: darkgreen;
+      font-size: 18px;
+      line-height: 1.8;
+      text-align: justify;
+    }
+    a { text-decoration: none; color: #0b5ed7; }
+    a:hover { text-decoration: underline; }
+    .shadow { text-shadow: 2px 2px 4px grey; font-weight: bold; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>CSS Styling Demo</h1>
+ 
+  <div class="box">
+    <h2>Three Ways to Add CSS</h2>
+ 
+    <!-- 3. Inline CSS -->
+    <p style="color: red; font-family: Arial; font-size: 20px;">
+      This paragraph uses <b>inline CSS</b>.
+    </p>
+ 
+    <p class="internal">
+      This paragraph is styled using <b>internal CSS</b> written inside the &lt;style&gt; tag
+      in the head section. It shows colour, font size, line height and text alignment.
+    </p>
+ 
+    <p>This heading and box are styled by the <b>external CSS</b> file (style11.css).</p>
+  </div>
+ 
+  <div class="units">
+    <p class="shadow">Text with shadow, bold and italic style.</p>
+    <p>Visit <a href="https://www.chitkara.edu.in">Chitkara University</a> for more information.</p>
+  </div>
+</body>
+</html>
