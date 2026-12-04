@@ -1,0 +1,27 @@
+/* External CSS file: style11.css */
+body {
+  font-family: Georgia, serif;
+  background-color: #f9f9f9;      /* hex colour */
+  margin: 0;
+}
+ 
+h1 {
+  color: rgb(27, 42, 73);         /* rgb colour */
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+ 
+.box {
+  width: 60%;                      /* percentage unit */
+  margin: 20px auto;
+  padding: 1.5em;                  /* em unit */
+  background-color: hsl(0, 85%, 95%);   /* hsl colour */
+  border-left: 6px solid crimson;  /* named colour */
+}
+ 
+.units {
+  font-size: 1.2rem;               /* rem unit */
+  width: 50vw;                     /* viewport width unit */
+  margin: 10px auto;
+}
