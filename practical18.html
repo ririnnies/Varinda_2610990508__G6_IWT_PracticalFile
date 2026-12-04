@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Grid and Utilities</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+ 
+  <!-- Header using utility classes -->
+  <header class="bg-dark text-white text-center py-4 mb-4">
+    <h1 class="display-5">Department of CSE</h1>
+    <p class="lead mb-0">Page layout using the Bootstrap grid system</p>
+  </header>
+ 
+  <div class="container">
+ 
+    <!-- Row 1: three equal columns -->
+    <h4 class="mb-3">1. Three equal columns (col-md-4)</h4>
+    <div class="row g-3 mb-4">
+      <div class="col-md-4"><div class="p-3 bg-primary text-white rounded shadow-sm">Column 1</div></div>
+      <div class="col-md-4"><div class="p-3 bg-success text-white rounded shadow-sm">Column 2</div></div>
+      <div class="col-md-4"><div class="p-3 bg-danger text-white rounded shadow-sm">Column 3</div></div>
+    </div>
+ 
+    <!-- Row 2: unequal columns (8 + 4) -->
+    <h4 class="mb-3">2. Main content and sidebar (col-md-8 + col-md-4)</h4>
+    <div class="row g-3 mb-4">
+      <div class="col-md-8">
+        <div class="p-4 bg-white border rounded">
+          <h5>Main Content</h5>
+          <p class="mb-0">This area takes 8 of the 12 columns on medium and larger screens and stacks on mobile.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 bg-warning rounded"><h5>Sidebar</h5><p class="mb-0">Takes 4 columns.</p></div>
+      </div>
+    </div>
+ 
+    <!-- Row 3: responsive breakpoints -->
+    <h4 class="mb-3">3. Responsive columns (col-12 col-sm-6 col-lg-3)</h4>
+    <div class="row g-3 mb-4">
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 bg-info rounded text-center">A</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 bg-info rounded text-center">B</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 bg-info rounded text-center">C</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 bg-info rounded text-center">D</div></div>
+    </div>
+ 
+    <!-- Utility classes: flex, spacing, text, border -->
+    <h4 class="mb-3">4. Utility classes</h4>
+    <div class="d-flex justify-content-between align-items-center p-3 mb-4 border border-2 border-dark rounded bg-white">
+      <span class="fw-bold text-uppercase">Flex utility</span>
+      <span class="badge bg-secondary">badge</span>
+      <span class="text-danger fst-italic">red italic text</span>
+      <button class="btn btn-outline-dark btn-sm">Button</button>
+    </div>
+  </div>
+ 
+  <footer class="bg-dark text-white-50 text-center py-3 mt-4">
+    <small>&copy; 2026 Chitkara University</small>
+  </footer>
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
