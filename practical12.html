@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - CSS Selectors</title>
+  <link rel="stylesheet" href="style12.css">
+</head>
+<body>
+  <div class="profile">
+    <img src="avatar.png" alt="Student photo" width="90">
+    <h2>Student Profile</h2>
+    <p>Name: <span id="student-name">Varinda Kapahtia</span></p>
+    <p>Roll No: <span class="highlight">2610990508</span></p>
+ 
+    <ul>
+      <li class="skill">HTML5</li>
+      <li class="skill">CSS3</li>
+      <li class="skill">Bootstrap</li>
+    </ul>
+ 
+    <p>Website: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+    <label>Hobby: <input type="text" value="Coding"></label>
+  </div>
+ 
+  <div class="profile">
+    <h2>Specificity Demo</h2>
+    <p>Element selector only (grey).</p>
+    <p class="note">Class selector wins (orange).</p>
+    <p class="note" id="special">ID selector wins over class (purple).</p>
+ 
+    <h2>Inheritance Demo</h2>
+    <div class="parent">
+      Parent text (size and colour set here)
+      <div class="child">Child inherits font size and colour but not the border.</div>
+    </div>
+  </div>
+</body>
+</html>
