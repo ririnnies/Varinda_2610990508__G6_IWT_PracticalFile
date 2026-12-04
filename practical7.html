@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration - Validated</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; }
+    form { background: white; width: 420px; margin: 20px auto; padding: 20px; border-radius: 8px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input[type=text], input[type=password], input[type=email], input[type=tel],
+    input[type=number], input[type=date], select { width: 100%; padding: 6px; box-sizing: border-box; }
+    input:valid { border: 2px solid green; }
+    input:invalid { border: 2px solid red; }
+  </style>
+</head>
+<body>
+  <form action="#" method="post">
+    <h2>Student Registration</h2>
+ 
+    <label for="name">Full Name (letters only, 3-30 characters)</label>
+    <input type="text" id="name" name="name" required minlength="3" maxlength="30"
+           pattern="[A-Za-z ]+" title="Only letters and spaces are allowed">
+ 
+    <label for="roll">Roll Number (10 digits)</label>
+    <input type="text" id="roll" name="roll" required pattern="[0-9]{10}"
+           title="Roll number must contain exactly 10 digits">
+ 
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required placeholder="name@example.com">
+ 
+    <label for="phone">Mobile Number</label>
+    <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}"
+           title="Enter a valid 10-digit Indian mobile number">
+ 
+    <label for="pass">Password (minimum 8 characters)</label>
+    <input type="password" id="pass" name="pass" required minlength="8" maxlength="20">
+ 
+    <label for="age">Age (16 to 30)</label>
+    <input type="number" id="age" name="age" required min="16" max="30">
+ 
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required min="1996-01-01" max="2010-12-31">
+ 
+    <label for="branch">Branch</label>
+    <select id="branch" name="branch" required>
+      <option value="">-- Select Branch --</option>
+      <option value="cse">CSE</option>
+      <option value="ece">ECE</option>
+    </select>
+ 
+    <br>
+    <input type="checkbox" id="agree" required>
+    <label for="agree" style="display:inline">I agree to the terms and conditions</label>
+ 
+    <br><br>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
